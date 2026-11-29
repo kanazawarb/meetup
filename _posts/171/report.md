@@ -25,6 +25,10 @@ prev: true
 * 12/12（土）の忘新年会の会場探しと予約
 * SUZURIアルバム（旧30days）のログイン認証が厳しくなり、運営アカウント側でアルバムを作成 [[SUZURIアルバム]](https://30d.jp/kzrb/161) [[30d.jp のお知らせ]](https://30d.jp/infos/2026/10/29/post-485/)
 
+## Slack ログ
+
+* <a href="/171/slack_archive/" target="_blank" rel="noopener">#meetup171 チャンネルのログ（別ウィンドウで開きます）</a>
+
 ## 運営ブレストログ
 
 * [meetup 171 運用ブレストログ](https://github.com/kanazawarb/meetup/wiki/meetup-171-%E9%81%8B%E7%94%A8%E3%83%96%E3%83%AC%E3%82%B9%E3%83%88%E3%83%AD%E3%82%B0)
