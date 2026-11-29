@@ -5,7 +5,7 @@ title: "Meetup #171"
 nav_exclude: true
 published: true
 number: 171
-#next: true
+next: true
 prev: true
 
 ---

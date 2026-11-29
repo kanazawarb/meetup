@@ -12,6 +12,15 @@ description: "開催した Meetup のレポートです"
 
 <ul>
   <li class="meetup__card">
+    <a href="/172" class="meetup__link">Meetup#172
+      <span class="meetup__date text-grey-dk-000">2026-12-12 (Sat)</span>
+      <p class="meetup__description text-grey-dk-300">
+        年末LT大会 - オフライン
+      </p>
+    </a>
+  </li>
+
+  <li class="meetup__card">
     <a href="/171" class="meetup__link">Meetup#171
       <span class="meetup__date text-grey-dk-000">2026-11-21 (Sat)</span>
       <p class="meetup__description text-grey-dk-300">
