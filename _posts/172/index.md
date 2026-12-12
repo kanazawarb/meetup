@@ -88,6 +88,7 @@ is_event_open_or_closed="closed"の時にreport.mdがあればレポートペー
 | 休憩 | | | |
 | 視野と視座の違いについて | | | sudo |
 | 俺と合同会社BuriKaigi  | | | PharaohKJ |
+| MCP とボクと ときどき Ruby | | | 4geru |
 | 運営ブレスト                      | 16:25 | 30m  | 有志                                                    |
 | 片付け＆撤収                      | 16:55 | 5m   | みんな                                                  |
 
