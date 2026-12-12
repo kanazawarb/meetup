@@ -89,6 +89,20 @@ is_event_open_or_closed="closed"の時にreport.mdがあればレポートペー
 | 視野と視座の違いについて | | | sudo |
 | 俺と合同会社BuriKaigi  | | | PharaohKJ |
 | MCP とボクと ときどき Ruby | | | 4geru |
+| 北陸Ruby会議 | | | taketo1113 |
+| 休憩 | | | |
+| デスクトップに常駐するマスコットキャラクターを作ってみた | | | sudo |
+| v6only vpn | | | akashi004 |
+| 現時点の 2026年買ってよかったもの | | | muryoimpl |
+| 文通 2026 | | | kiyohara |
+| 休憩 | | | |
+| agentのsystem prompt書いてますか？ | | | wtnabe |
+| 私の主人はToYama | | | ToYama |
+| モンスターハンターワイルズは、なぜ面白いのか！ | | | t.miyakawa244 |
+| 近況 - コーヒー編 | | | takayukiatkwsk |
+| 休憩 | | | |
+| agentbusのご紹介 | | | izawa |
+| 2026: Through My Camera Roll 後編 | | | keiko713 |
 | 運営ブレスト                      | 16:25 | 30m  | 有志                                                    |
 | 片付け＆撤収                      | 16:55 | 5m   | みんな                                                  |
 
