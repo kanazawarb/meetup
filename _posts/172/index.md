@@ -87,6 +87,7 @@ is_event_open_or_closed="closed"の時にreport.mdがあればレポートペー
 | HanaLimaのご紹介 | | | izawa |
 | 休憩 | | | |
 | 視野と視座の違いについて | | | sudo |
+| 俺と合同会社BuriKaigi  | | | PharaohKJ |
 | 運営ブレスト                      | 16:25 | 30m  | 有志                                                    |
 | 片付け＆撤収                      | 16:55 | 5m   | みんな                                                  |
 
