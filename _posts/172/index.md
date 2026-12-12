@@ -71,6 +71,22 @@ is_event_open_or_closed="closed"の時にreport.mdがあればレポートペー
 | 開場                              | 13:00 |      |                                                         |
 | オープニング＆発表順決定          | 13:15 | 30m  |                                                         |
 | LT 発表                           |       |      |                                                         |
+| 近況 - 仕事編 | | | takayukiatkwsk |
+| sld | | | muryoimpl |
+| AI agent いろいろつかってみた紹介 | | | kiyohara |
+| 2026: Through My Camera Roll 前編 | | | keiko713 |
+| 休憩 | | | |
+| IPAddr 2026 | | | t.taketo1113 |
+| 53歳、プロダクトエンジニアになる。 | | | t.miyakawa244 |
+| 世界最速でibis-officeのNixパッケージを作った話 | | | ToYama |
+| non-exportable な ssh 鍵管理 | | | akashi004 |
+| 休憩 | | | |
+| 2026年のアップデート情報 | | | wtnabe |
+| 電子ペーパーデバイスでお天気ダッシュボードを作ってみた | | | yoshioka440 |
+| Nixで作るコンテナイメージ | | | nezymaky |
+| HanaLimaのご紹介 | | | izawa |
+| 休憩 | | | |
+| 視野と視座の違いについて | | | sudo |
 | 運営ブレスト                      | 16:25 | 30m  | 有志                                                    |
 | 片付け＆撤収                      | 16:55 | 5m   | みんな                                                  |
 
