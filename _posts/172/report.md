@@ -16,35 +16,22 @@ prev: true
 
 ## 話題
 
-* 年末LT大会として、エントリー 26 件の LT が 2 周にわたって行われた
-* 近況 - 仕事編
-* 自作のスライド作成ツール sld の紹介
-* AI agent をいろいろ使ってみた紹介
-* 写真で振り返る 2026 年（前編・後編）
+* 年末LT大会として、エントリー 26 件の LT が 2 周にわたって行われた。発表の一覧は [イベントページのタイムテーブル](/172/#ざっくりタイムテーブル) を参照
 * Ruby の IPAddr の 2026 年のアップデート [[Speaker Deck]](https://speakerdeck.com/taketo1113/kzrb172-ipaddr-2026)
   + ipaddr v1.3.2 に入ったパッチの紹介も [[GitHub]](https://github.com/ruby/ipaddr/pull/117)
-* 53 歳でプロダクトエンジニアになった話と、App Store で公開中の iOS アプリ「読しるべ」 [[App Store]](https://apps.apple.com/jp/app/%E8%AA%AD%E3%81%97%E3%82%8B%E3%81%B9/id6778849122)
-* 世界最速で ibis-office の Nix パッケージを作った話 [[GitHub]](https://github.com/ToYama170402/nix-ibis-office)
-* non-exportable な ssh 鍵管理
-* 2026 年のアップデート情報 [[Speaker Deck]](https://speakerdeck.com/wtnabe/kzrb-172-updates-for-year-2026)
+* App Store で公開中の iOS アプリ「読しるべ」の紹介 [[App Store]](https://apps.apple.com/jp/app/%E8%AA%AD%E3%81%97%E3%82%8B%E3%81%B9/id6778849122)
+* ibis-office の Nix パッケージ [[GitHub]](https://github.com/ToYama170402/nix-ibis-office)
 * M5Stack CoreInk で作った電子ペーパーのお天気ダッシュボード
   + Python から C++ に書き換えて、バッテリー持ちが 1 週間から 2 か月に伸びた
-* Nix で作るコンテナイメージ [[GitHub]](https://github.com/NezyMaky/nix-based-container-image-sample)
+* Nix で作るコンテナイメージのサンプルリポジトリ [[GitHub]](https://github.com/NezyMaky/nix-based-container-image-sample)
   + Nix の脆弱性スキャンや SBOM の話にも広がった
-* Mac で Linux の VM を GUI から作って動かす HanaLima の紹介 [[Speaker Deck]](https://speakerdeck.com/izawa/hanalima-lt)
-* 視野と視座の違いについて [[Speaker Deck]](https://speakerdeck.com/umitsuki/shiya-ha-hiroku-temo-shiza-ga-takakunai-to-muda-ni-naru-5da3d32d-f1ec-4dfe-88cb-95f985b898a7)
+* HanaLima は、AI agent 向けに隔離された使い捨ての Linux 環境を手早く作れる点が話題に [[izawa.github.io]](https://izawa.github.io/HanaLima/)
 * 合同会社 BuriKaigi と BuriKaigi の話 [[BuriKaigi]](https://burikaigi.dev/)
 * MCP と Ruby の話（MCP の Ruby SDK も話題に） [[GitHub]](https://github.com/modelcontextprotocol/ruby-sdk)
-* 北陸Ruby会議02 の振り返りと RubyKaigi 2027 の話題 [[北陸Ruby会議02]](https://regional.rubykaigi.org/hokuriku02/)
-* デスクトップに常駐するマスコットキャラクターを作ってみた（Android 版・Windows 版） [[GitHub]](https://github.com/s-lifecore/desktop-mascot)
-* v6only な VPN の話
-* 2026 年に買ってよかったもの
-* 文通 2026
-* agent の system prompt を書いているか、という話（ノースライド） [[GitHub]](https://github.com/wtnabe/my-agent-extensions)
-* 「私の主人は ToYama」
-* モンスターハンターワイルズはなぜ面白いのか
-* コーヒーの近況 [[silk dripper]](https://beandycoffee.com/pages/silk-dripper-1)
-* agentbus: 作業中の Codex と Claude Code が話せるようにしてみた [[Speaker Deck]](https://speakerdeck.com/izawa/agentbus-lt)
+* 北陸Ruby会議02 の振り返りから RubyKaigi 2027 の話題へ [[北陸Ruby会議02]](https://regional.rubykaigi.org/hokuriku02/) [[RubyKaigi 2027]](https://rubykaigi.org/2027/)
+* デスクトップに常駐するマスコットキャラクターの Android 版・Windows 版 [[GitHub]](https://github.com/s-lifecore/desktop-mascot)
+* agent の system prompt を書いているか、という話（ノースライド）で紹介されたリポジトリ [[GitHub]](https://github.com/wtnabe/my-agent-extensions)
+* コーヒーの近況で紹介された silk dripper [[silk dripper]](https://beandycoffee.com/pages/silk-dripper-1)
 
 <!-- 運営ブレストができた場合はログを作成してリンクを記載する
 ## 運営ブレストログ
