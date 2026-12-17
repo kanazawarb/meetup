@@ -40,6 +40,10 @@ prev: true
 
 -->
 
+## Slack ログ
+
+* <a href="/172/slack_archive/" target="_blank" rel="noopener">#meetup172 チャンネルのログ（別ウィンドウで開きます）</a>
+
 ## まとめ
 
 * [Kanazawa.rb meetup 172 - SUZURIアルバム](https://30d.jp/kzrb/162)
